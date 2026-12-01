@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">MD Abdul Jabbar Adnan, software and AI engineer in Melbourne</title>
+  <desc id="desc">My software is in daily use on a children's cancer ward. What is running: PulseNote in daily clinical use, Onco Scanner in clinical validation, Travista OS running a business end to end, PHOSB website live.</desc>
+  <rect x="1" y="1" width="1198" height="398" rx="26" fill="#0b1016" stroke="#1e2a37" stroke-width="2"/>
+  <g id="title-block" transform="translate(56 44)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#2dd4bf">SOFTWARE AND AI ENGINEER · MELBOURNE</text>
+    <line x1="0" y1="34" x2="500" y2="34" stroke="#2a3a4b"/>
+    <text x="0" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1.8" fill="#e7eef4">Adnan</text>
+    <text x="0" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#b9c5d0">My software is in daily use</text>
+    <text x="0" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#b9c5d0">on a children's cancer ward.</text>
+    <g transform="translate(0 214)">
+      <rect width="127" height="32" rx="16" fill="#2dd4bf" />
+      <text x="63.5" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#04201d">Clinical AI</text>
+    </g>
+    <g transform="translate(137 214)">
+      <rect width="118" height="32" rx="16" fill="#18222d" stroke="#2a3a4b"/>
+      <text x="59" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#b9c5d0">Full stack</text>
+    </g>
+    <g transform="translate(265 214)">
+      <rect width="154" height="32" rx="16" fill="#18222d" stroke="#2a3a4b"/>
+      <text x="77" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#b9c5d0">Swinburne 2026</text>
+    </g>
+    <line x1="0" y1="288" x2="500" y2="288" stroke="#2a3a4b"/>
+    <text x="0" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#b9c5d0">ajadnan.com →</text>
+  </g>
+  <g id="proof" transform="translate(608 34)">
+    <rect width="552" height="332" rx="16" fill="#111821" stroke="#2a3a4b" stroke-width="1.5"/>
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#9aaaba">WHAT IS RUNNING</text>
+    <rect x="444" y="16" width="86" height="26" rx="13" fill="#0e2a2b"/>
+    <text x="487" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#2dd4bf">DEC 2026</text>
+    <line x1="0" y1="56" x2="552" y2="56" stroke="#2a3a4b"/>
+    <g transform="translate(22 96)">
+      <circle cx="7" cy="-6" r="7" fill="#2dd4bf"/>
+      <text x="28" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e7eef4">PulseNote</text>
+      <text x="508" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9aaaba">In daily clinical use</text>
+      <line x1="0" y1="26" x2="508" y2="26" stroke="#2a3a4b" stroke-dasharray="3 5"/>
+    </g>
+    <g transform="translate(22 158)">
+      <circle cx="7" cy="-6" r="7" fill="#fbbf24"/>
+      <text x="28" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e7eef4">Onco Scanner</text>
+      <text x="508" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9aaaba">In clinical validation</text>
+      <line x1="0" y1="26" x2="508" y2="26" stroke="#2a3a4b" stroke-dasharray="3 5"/>
+    </g>
+    <g transform="translate(22 220)">
+      <circle cx="7" cy="-6" r="7" fill="#2dd4bf"/>
+      <text x="28" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e7eef4">Travista OS</text>
+      <text x="508" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9aaaba">Runs a business end to end</text>
+      <line x1="0" y1="26" x2="508" y2="26" stroke="#2a3a4b" stroke-dasharray="3 5"/>
+    </g>
+    <g transform="translate(22 282)">
+      <circle cx="7" cy="-6" r="7" fill="#2dd4bf"/>
+      <text x="28" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e7eef4">PHOSB website</text>
+      <text x="508" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9aaaba">Live</text>
+      
+    </g>
+  </g>
+</svg>
