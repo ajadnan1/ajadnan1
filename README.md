@@ -105,7 +105,7 @@ The model is the easy part. Most of the work is measuring it and fencing it in.
 | **Backend** | Node, Azure Functions, Express, REST APIs, Next.js server actions, Prisma, Payload CMS |
 | **Data** | Postgres, Supabase, Firestore, row-level security, field-level encryption |
 | **Cloud and delivery** | Azure, Firebase, AWS Bedrock, Railway, Vercel, Cloudflare, Docker, GitHub Actions CI/CD, gitleaks secret scanning |
-| **AI** | Retrieval augmented generation on Azure AI Search, an LLM hosted in Azure, Gemini for transcription and document extraction, citation grounding, deterministic rule engines beside the model |
+| **AI** | Model harness and evals, RAG, AI-powered OCR, voice transcription, rule-based guardrails |
 
 **Before this:** full-stack engineering intern at CogniBuild, data analytics intern at Prompcorp, student representative on Swinburne's Academic Senate, and president of the Swinburne Islamic Society.
 
